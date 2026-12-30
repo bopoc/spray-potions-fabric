@@ -44,7 +44,7 @@
 
 ## Установка
 
-1. Скачайте `build/libs/spray-potions-1.0.0.jar`.
+1. Скачайте `spray-potions-1.0.0.jar` со страницы релизов: https://github.com/bopoc/spray-potions-fabric/releases/latest (или соберите сами — см. ниже; готовый файл появится в `build/libs/`).
 2. Положите его в папку `mods` Minecraft 26.2 с установленным Fabric Loader 0.20.1+.
 3. Требуется Fabric API 0.161.2+26.2 (или новее).
 
