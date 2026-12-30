@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "misc",
+  "group": "spraying_potion",
+  "input": "#spraypotion:fillable_potions",
+  "material": "spraypotion:spray_bottle",
+  "result": {
+    "id": "spraypotion:spraying_potion"
+  }
+}
