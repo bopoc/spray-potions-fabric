@@ -1,6 +1,6 @@
-package com.spraypotion.item;
+package com.combatexpanded.item;
 
-import com.spraypotion.entity.SprayCloudEntity;
+import com.combatexpanded.entity.SprayCloudEntity;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
@@ -56,7 +56,7 @@ public class SprayingPotionItem extends Item {
         // one of ours — goes through the localized "Spraying %s" / "Распыление: %s" wrapper with a
         // readable fallback, instead of showing a raw missing translation key.
         if (isModdedPotion(contents) || !VANILLA_POTION_NAMES.contains(name)) {
-            return Component.translatable("item.spraypotion.spraying_potion.modded", moddedPotionName(name));
+            return Component.translatable("item.combatexpanded.spraying_potion.modded", moddedPotionName(name));
         }
         return contents.getName(this.descriptionId + ".effect.");
     }
@@ -137,7 +137,7 @@ public class SprayingPotionItem extends Item {
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> builder, TooltipFlag flag) {
         int remaining = stack.getMaxDamage() - stack.getDamageValue();
-        builder.accept(Component.translatable("tooltip.spraypotion.sprays_left", remaining)
+        builder.accept(Component.translatable("tooltip.combatexpanded.sprays_left", remaining)
             .withStyle(ChatFormatting.GRAY));
     }
 

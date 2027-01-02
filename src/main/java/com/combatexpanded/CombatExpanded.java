@@ -1,7 +1,7 @@
-package com.spraypotion;
+package com.combatexpanded;
 
-import com.spraypotion.entity.SprayCloudEntity;
-import com.spraypotion.item.SprayingPotionItem;
+import com.combatexpanded.entity.SprayCloudEntity;
+import com.combatexpanded.item.SprayingPotionItem;
 import com.mojang.serialization.MapCodec;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
@@ -27,8 +27,8 @@ import net.minecraft.world.item.alchemy.Potions;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public final class SprayPotions implements ModInitializer {
-    public static final String MOD_ID = "spraypotion";
+public final class CombatExpanded implements ModInitializer {
+    public static final String MOD_ID = "combatexpanded";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     public static Identifier id(String path) {
@@ -97,7 +97,7 @@ public final class SprayPotions implements ModInitializer {
     );
 
     // ------------------------------------------------------------------------------------------
-    // Particle: tinted, soft smoke puffs (client provider is registered in SprayPotionsClient)
+    // Particle: tinted, soft smoke puffs (client provider is registered in CombatExpandedClient)
     // ------------------------------------------------------------------------------------------
 
     public static final ParticleType<ColorParticleOption> SPRAY_SMOKE = Registry.register(
@@ -129,6 +129,6 @@ public final class SprayPotions implements ModInitializer {
             .register(output -> BuiltInRegistries.POTION.listElements()
                 .forEach(potion -> output.accept(sprayingPotionOf(potion))));
 
-        LOGGER.info("Spray Potions initialized");
+        LOGGER.info("Combat Expanded initialized");
     }
 }

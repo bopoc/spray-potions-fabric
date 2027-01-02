@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "spraypotion:item/spray_bottle"
+    "layer0": "combatexpanded:item/spray_bottle"
   }
 }

@@ -1,7 +1,7 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "spraypotion:item/spraying_potion",
+    "model": "combatexpanded:item/spraying_potion",
     "tints": [
       {
         "type": "minecraft:potion",

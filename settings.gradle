@@ -9,4 +9,4 @@ pluginManagement {
 	}
 }
 
-rootProject.name = 'spray-potions-fabric'
+rootProject.name = 'combat-expanded-fabric'

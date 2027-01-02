@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "misc",
+  "group": "spraying_potion",
+  "input": "#combatexpanded:fillable_potions",
+  "material": "combatexpanded:spray_bottle",
+  "result": {
+    "id": "combatexpanded:spraying_potion"
+  }
+}

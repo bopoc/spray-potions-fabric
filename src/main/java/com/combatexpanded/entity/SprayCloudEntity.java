@@ -1,6 +1,6 @@
-package com.spraypotion.entity;
+package com.combatexpanded.entity;
 
-import com.spraypotion.SprayPotions;
+import com.combatexpanded.CombatExpanded;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ColorParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
@@ -138,7 +138,7 @@ public class SprayCloudEntity extends Entity {
 
     /** Creates a puff that is already positioned and carries the given potion. */
     public SprayCloudEntity(ServerLevel level, double x, double y, double z, PotionContents contents) {
-        this(SprayPotions.SPRAY_CLOUD, level);
+        this(CombatExpanded.SPRAY_CLOUD, level);
         this.setPos(x, y, z);
         this.setPotionContents(contents);
     }
@@ -557,7 +557,7 @@ public class SprayCloudEntity extends Entity {
 
         boolean moving = center.distanceToSqr(from) > 0.0036; // more than ~0.06 blocks per tick
         int color = ARGB.opaque(this.potionContents.getColor());
-        ColorParticleOption smoke = ColorParticleOption.create(SprayPotions.SPRAY_SMOKE, color);
+        ColorParticleOption smoke = ColorParticleOption.create(CombatExpanded.SPRAY_SMOKE, color);
 
         // Counts are per puff: one spray launches several puffs, so each one emits a moderate
         // amount at a constant rate (faster while moving, steady while hovering or resting).
@@ -576,7 +576,7 @@ public class SprayCloudEntity extends Entity {
     private void emitInitialBurst(ServerLevel level) {
         Vec3 center = this.cloudCenter();
         int color = ARGB.opaque(this.potionContents.getColor());
-        ColorParticleOption smoke = ColorParticleOption.create(SprayPotions.SPRAY_SMOKE, color);
+        ColorParticleOption smoke = ColorParticleOption.create(CombatExpanded.SPRAY_SMOKE, color);
         level.sendParticles(smoke, center.x, center.y, center.z, 4, 0.26, 0.18, 0.26, 0.012);
         level.sendParticles(ColorParticleOption.create(ParticleTypes.ENTITY_EFFECT, color),
             center.x, center.y, center.z, 1, 0.18, 0.12, 0.18, 0.02);

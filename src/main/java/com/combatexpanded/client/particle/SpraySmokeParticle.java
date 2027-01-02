@@ -1,4 +1,4 @@
-package com.spraypotion.client.particle;
+package com.combatexpanded.client.particle;
 
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.particle.Particle;
@@ -97,7 +97,7 @@ public class SpraySmokeParticle extends SingleQuadParticle {
         return t * t * (3.0F - 2.0F * t);
     }
 
-    /** Creates coloured campfire-style smoke particles for {@code spraypotion:spray_smoke}. */
+    /** Creates coloured campfire-style smoke particles for {@code combatexpanded:spray_smoke}. */
     public static final class Provider implements ParticleProvider<ColorParticleOption> {
         private final SpriteSet sprites;
 

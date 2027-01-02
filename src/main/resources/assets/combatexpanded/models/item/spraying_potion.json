@@ -2,6 +2,6 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "minecraft:item/potion_overlay",
-    "layer1": "spraypotion:item/spraying_potion"
+    "layer1": "combatexpanded:item/spraying_potion"
   }
 }
